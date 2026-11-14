@@ -1,0 +1,25 @@
+name: 遇到问题 / Something went wrong
+description: 哪里不对、哪里不好用 / Something is broken or hard to use
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: 发生了什么 / What happened
+      description: 你做了什么、想要什么、实际怎么了。能重现的话写下怎么重现。/ What you did, what you expected, what happened instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: 版本 / Version
+      description: 设置 →“更多”页最下面那行，比如 Metis Voice 0.4 / The last line of Settings → More
+  - type: input
+    id: mac
+    attributes:
+      label: Mac 和系统 / Mac and macOS
+      description: 比如 MacBook Air M2、macOS 15.3
+  - type: textarea
+    id: more
+    attributes:
+      label: 别的 / Anything else
+      description: 截图、录屏都可以。请不要贴你的 key、密码或不想公开的话：这里谁都能看到。/ Screenshots welcome. Don't paste keys, passwords or anything private: this is public.
