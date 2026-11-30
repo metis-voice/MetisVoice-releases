@@ -1,34 +1,64 @@
+<div align="center">
+
+<img src="assets/icon.png" width="96" alt="Metis Voice">
+
 # Metis Voice
 
-在 Mac 上任何应用里按住一个键说话，松开就打成文字。识别在你自己的 Mac 上跑。
+**Mac 上只用两个键的语音输入：按住说话，松手就是字。**
 
-这里只放安装包和更新，代码不在这里。
+**中文** · [English](README.en.md)
+
+### [⬇ 下载最新版](https://github.com/metis-voice/MetisVoice-releases/releases/latest)
+
+Apple 芯片（M1 及以后）· macOS 14 以上
+
+<img src="assets/hero.gif" width="800" alt="按住右 ⌘ 说话，松开，整理好的字打在光标处">
+
+</div>
+
+## 它是怎么工作的
+
+你说一句话，变成打好的字，或办好的事。下面是我设计它时画的白板：每一行是一种按法，一眼看出它经过哪几块。
+
+<img src="assets/whiteboard-flow.png" alt="Metis Voice 骨架白板：四种按法各自经过 手和眼、听、写、对话层、办、回 哪几块">
+
+**两个键，四种按法：**
+
+- **右 ⌘ 按住说**：在任何应用里说话，松开，字打在光标处。接上一个 AI 后，口头禅、改口、重复会替你理顺。
+- **右 ⌥ 按住说一句**：问问题、翻译、改选中的那段字、替你写一段。
+- **右 ⌥ 点一下**：弹出发送框，打字或说话，按空格圈一处屏幕，连话带图交给你自己的 Claude Code 或 Codex。
+- **右 ⌥ 连点两下**：和 AI 来回说话，要办的事交给你的 Agent。
+
+默认在这台 Mac 上识别：录音不出电脑，没网也能用。
+
+<!-- 宣传片：视频链接拿到后，把这一段换成“## 两分钟看完整演示”、链接、和“片里它说的每一句、出的每张卡，都是软件真跑出来的。” -->
 
 ## 安装
 
-1. 在右边的 **Releases** 里下载最新一版的 `MetisVoice-<版本>.dmg`。
+1. 下载最新一版的 [`MetisVoice-<版本>.dmg`](https://github.com/metis-voice/MetisVoice-releases/releases/latest)。
 2. 打开它，把 Metis Voice 拖进“应用程序”。
-3. 第一次打开时如果提示“无法验证开发者”：打开“系统设置 → 隐私与安全性”，往下找到 Metis Voice，点“仍要打开”。
-4. 照引导给麦克风和辅助功能权限，等识别模型下好（约 1 GB），按住右 ⌘ 说话。
+3. 第一次打开，照引导给麦克风和辅助功能权限，然后按住右 ⌘ 说话。
 
-详细的步骤在每一版附带的“安装说明.txt”里。
+## 价钱
 
-**只支持 Apple 芯片（M1 及以后）的 Mac、macOS 14 以上。** Intel 芯片的 Mac 打不开它（系统会说这台 Mac 不支持）。
+现在是内测版，可以免费用。内测结束后需要授权码：**内测价 ¥30，一次买断，不订阅。**
 
-## 更新
+授权码即将在爱发电发售：https://afdian.com/a/AtopoS_Cx331
 
-装好以后不用再来这里：app 每天自己查一次新版，有了就在后台下好，等你一阵子没用时装上，装完胶囊会说一句“已更新到 x.x”。不想自动装，可以在设置 →“更多”里关掉，菜单栏图标的菜单里也能“检查更新”。
+## 常见问题
 
-## 支持作者
+**我的录音会传到哪？**
+选本机模型时，录音不出这台 Mac。选云端识别，或让 AI 整理、回答时，内容会发给你自己选的那家服务。
 
-Metis Voice 的爱发电主页：https://afdian.com/a/AtopoS_Cx331
-授权码之后会在这里发售。
+**一定要有 AI 的账号吗？**
+只是说话变成字，不用。要它整理、回答、替你办事，需要接上一个 AI，引导里会带你接。
 
-## 遇到问题
+**支持 Intel 的 Mac、Windows 吗？**
+现在只支持 Apple 芯片的 Mac。
 
-点上面的 **Issues → New issue**，照模板写：做了什么、想要什么、实际怎么了。也可以让你的 AI 帮你写好再提。
+**怎么更新？**
+不用回来这里：app 每天自己查一次新版，在后台下好，等你一阵子没用时装上。不想自动装可以在设置里关掉。
 
----
+## 遇到问题、想要什么功能
 
-Metis Voice: hold a key in any app on your Mac, speak, let go, and it's typed. Speech is recognized on your Mac.
-Apple silicon (M1 or later) and macOS 14 or later only; it does not run on Intel Macs. Download the newest `.dmg` from **Releases**, drag the app to Applications; the first time, allow it in System Settings → Privacy & Security → Open Anyway. After that it updates itself. Found a problem? Open an issue.
+点上面的 **Issues → New issue** 告诉我。在软件里也行：按住右 ⌥ 说“反馈一下：……”，再到 设置 → 关于 → 发现问题 点“发给开发者”。
