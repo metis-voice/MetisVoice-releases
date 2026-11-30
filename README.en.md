@@ -31,7 +31,11 @@ You say something; it becomes typed text or a finished task. This is the whitebo
 
 Recognition runs on your Mac by default: your audio never leaves it, and it works offline.
 
-<!-- promo film: once the video link exists, replace this with "## The full demo, two minutes", the link, and "Every reply and every card in it came from the real app. The film is in Chinese." -->
+## The full demo, two minutes
+
+https://github.com/user-attachments/assets/b476e64d-e7c8-44b6-847d-d1d8367f6d9c
+
+Every reply and every card in it came from the real app. The film is in Chinese.
 
 ## Install
 
